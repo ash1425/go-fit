@@ -1,0 +1,7 @@
+workouts.json
+test_*.json
+target/
+*.class
+.idea/
+*.iml
+CODE_SMELLS.md
